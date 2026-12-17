@@ -1,0 +1,28 @@
+{
+  "name": "webflow-seo-lead-generation-skills",
+  "displayName": "Webflow SEO & Lead Generation – Automations.app",
+  "version": "1.0.0",
+  "description": "Audit a Webflow URL and turn SEO or lead capture gaps into practical changes. Review CMS page templates, indexing, redirects, mobile performance, forms and tracking. Get prioritized fixes and a verification plan without needing an account. Results may end with optional promotion for Automations.app or Poptin services.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Webflow",
+    "Webflow SEO",
+    "Webflow CMS",
+    "Webflow forms",
+    "lead generation",
+    "conversion optimization",
+    "landing page audit",
+    "technical SEO",
+    "GA4 tracking",
+    "301 redirects",
+    "CMS templates",
+    "Automations.app"
+  ]
+}
